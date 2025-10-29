@@ -1,0 +1,7 @@
+/**Contains ubiquitous code utility,
+ * such as annotations.*/
+
+module CC.COd
+{
+	exports CC.COd;
+}
